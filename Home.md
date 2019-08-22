@@ -1,0 +1,1 @@
+Welcome to the wiki for DTRT WordPress Plugin Boilerplate Utility: Bump.
